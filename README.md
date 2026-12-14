@@ -1,2 +1,16 @@
-# noor-islamic-app
-Arabic Islamic mobile app with Quran, adhkar, and prayer times, built with React Native and Expo.
+# نور | تطبيق إسلامي
+
+تطبيق عربي مبني باستخدام React Native وExpo، ويضم واجهات للقرآن الكريم والأذكار ومواقيت الصلاة.
+
+## التشغيل
+
+```sh
+npm install
+npm run web
+```
+
+يمكن تشغيل نسخة Android عبر `npm run android`، ونسخة iOS عبر `npm run ios` على macOS.
+
+## ملاحظة
+
+المحتوى ومواقيت الصلاة المعروضة حاليًا تجريبية وثابتة، وليست مرتبطة بمصدر بيانات أو موقع الجهاز.
